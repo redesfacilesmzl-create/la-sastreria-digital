@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Sastrería Digital | Estrategia & Tecnología</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; }
+        .bg-navy { background-color: #153150; }
+        .text-orange { color: #ED6F21; }
+        .border-orange { border-color: #ED6F21; }
+        .text-navy { color: #153150; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- HEADER: Logo sobre blanco -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <!-- ESPACIO PARA TU LOGO -->
+            <div class="h-12 w-auto flex items-center">
+                <img src="logowtmapa.png" alt="sastreriadigitalweb" class="h-full"> 
+            </div>
+        </div>
+        <nav class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-wider">
+            <a href="#cotizador" class="hover:text-orange transition">Cotizador IA</a>
+            <a href="#herramientas" class="hover:text-orange transition">Herramientas</a>
+            <a href="#academia" class="hover:text-orange transition">Aprende</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="max-w-6xl mx-auto pt-20 pb-12 px-6 text-center">
+        <span class="text-orange font-bold tracking-widest uppercase text-sm">Consultoría de alta costura tecnológica</span>
+        <h1 class="text-5xl md:text-7xl font-black text-navy mt-4 leading-tight">
+            Diseñamos el software que <br> <span class="italic text-gray-400">calza perfecto</span> en tu empresa.
+        </h1>
+    </section>
+
+    <!-- GUÍA AL CLIENTE Y COTIZADOR -->
+    <section id="cotizador" class="bg-gray-50 py-16 px-6 border-y border-gray-100">
+        <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            
+            <!-- Preguntas Guía -->
+            <div class="text-left">
+                <h2 class="text-2xl font-bold text-navy mb-6">¿Cómo pedir tu cotización?</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="bg-navy text-white rounded-full h-6 w-6 flex items-center justify-center text-xs mt-1 mr-3">1</span>
+                        <p><strong>Define el proceso:</strong> ¿Es inventario, ventas o finanzas?</p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="bg-navy text-white rounded-full h-6 w-6 flex items-center justify-center text-xs mt-1 mr-3">2</span>
+                        <p><strong>Escala del traje:</strong> ¿Cuántos usuarios lo operarán?</p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="bg-navy text-white rounded-full h-6 w-6 flex items-center justify-center text-xs mt-1 mr-3">3</span>
+                        <p><strong>Toques finales:</strong> ¿Necesitas que se conecte con otras Apps?</p>
+                    </li>
+                </ul>
+                <p class="mt-8 text-sm text-gray-500 italic">"Presiona el botón y cuéntanos tu necesidad de forma natural, la IA se encarga del resto."</p>
+            </div>
+
+            <!-- Cotizador Interactivo -->
+            <div class="bg-white p-8 rounded-3xl shadow-2xl shadow-blue-900/10 border border-gray-100">
+                <div id="status" class="text-xs font-bold text-gray-400 mb-4 uppercase text-center">Inicia la conversación</div>
+                <button id="btn-listen" class="group relative w-20 h-20 bg-navy rounded-full flex items-center justify-center mx-auto transition-all hover:scale-110 active:scale-95">
+                    <div class="absolute inset-0 bg-navy rounded-full animate-ping opacity-20 group-hover:opacity-40"></div>
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-orange" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
+                    </svg>
+                </button>
+                <div id="response-box" class="mt-8 hidden">
+                    <div class="p-4 bg-orange/5 rounded-lg border-l-4 border-orange">
+                        <p id="ai-price" class="text-2xl font-black text-navy">$ 0.00</p>
+                        <p id="ai-explanation" class="text-sm text-gray-600 mt-1"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HERRAMIENTAS ADMINISTRATIVAS -->
+    <section id="herramientas" class="max-w-6xl mx-auto py-20 px-6">
+        <h2 class="text-center text-3xl font-bold text-navy mb-12">Recursos para nuestros clientes</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <!-- Herramienta 1 -->
+            <div class="group p-8 border border-gray-100 rounded-2xl hover:bg-navy transition-all duration-300">
+                <div class="text-orange mb-4">
+                    <svg class="h-10 w-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-navy group-hover:text-white mb-2">Calculadora de Rentabilidad</h3>
+                <p class="text-gray-500 group-hover:text-gray-300 text-sm mb-6">Mide el ROI de tu empresa tras nuestra intervención digital.</p>
+                <a href="#" class="text-orange font-bold text-sm uppercase">Abrir herramienta →</a>
+            </div>
+
+            <!-- Herramienta 2 -->
+            <div class="group p-8 border border-gray-100 rounded-2xl hover:bg-navy transition-all duration-300">
+                <div class="text-orange mb-4">
+                    <svg class="h-10 w-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-navy group-hover:text-white mb-2">Planeador de Campañas</h3>
+                <p class="text-gray-500 group-hover:text-gray-300 text-sm mb-6">Estructura tus eventos y metas comerciales con inteligencia.</p>
+                <a href="#" class="text-orange font-bold text-sm uppercase">Iniciar plan →</a>
+            </div>
+
+            <!-- Herramienta 3 -->
+            <div id="academia" class="group p-8 border border-gray-100 rounded-2xl hover:bg-navy transition-all duration-300">
+                <div class="text-orange mb-4">
+                    <svg class="h-10 w-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-navy group-hover:text-white mb-2">Aprende con Nosotros</h3>
+                <p class="text-gray-500 group-hover:text-gray-300 text-sm mb-6">Tutoriales y webinars para dominar el ERP y la IA.</p>
+                <a href="#" class="text-orange font-bold text-sm uppercase">Ver academia →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-navy text-white py-8 text-center text-sm font-light">
+        <p>&copy; 2026 La Sastrería Digital - Manizales, Colombia. <br> <span class="text-gray-400">Hecho con precisión y bits.</span></p>
+    </footer>
+
+    <script>
+        // Logica simplificada para el boton de voz
+        const btn = document.getElementById('btn-listen');
+        const status = document.getElementById('status');
+        btn.onclick = () => {
+            status.innerText = "Escuchando solicitud...";
+            setTimeout(() => {
+                document.getElementById('response-box').classList.remove('hidden');
+                document.getElementById('ai-price').innerText = "USD 1,200 - 1,800";
+                document.getElementById('ai-explanation').innerText = "Tu traje incluye consultoría estratégica y el módulo de inventarios avanzado.";
+                status.innerText = "¡Presupuesto generado!";
+            }, 1500);
+        };
+    </script>
+</body>
+</html>
